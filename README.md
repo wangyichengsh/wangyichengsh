@@ -1,6 +1,5 @@
-### Hi, I'm [your name] 👋
+### Hi, I'm Yicheng Wang 👋
 
-[One line about yourself, e.g. "I work on LLM pretraining and post-training."]
 
 I write about pretraining and run small, reproducible experiments to check the ideas.
 
@@ -18,9 +17,8 @@ I write about pretraining and run small, reproducible experiments to check the i
 
 ---
 
-### 你好，我是【你的名字】
+### 你好，我是王奕晟
 
-【一句话介绍自己】
 
 我写一些关于预训练的想法，并用小规模、可复现的实验来检验它们。
 
