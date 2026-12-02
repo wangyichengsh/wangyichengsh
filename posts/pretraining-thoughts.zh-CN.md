@@ -25,7 +25,7 @@ MoE 要先说清分母。按总参数算，比例仍在 Chinchilla 附近；按�
 | 模型 | 总参数 | 激活参数 | 训练 token | token : 总参 | token : 激活参 |
 | --- | --- | --- | --- | --- | --- |
 | [MAI-Base-2](https://magica.com/news/microsoft-completes-pretraining-mai-base-2) | 2.8T | 80B | 50T（约 18% 为视觉数据，[来源](https://www.winzheng.com/en/article/microsoft-mai-base-2-moe-pretraining-2026)） | ≈18:1 | ≈625:1 |
-| [Marin Mochi 535B-A23B](https://eu.36kr.com/zh/p/3954525263756422) | 535B | 23B | 18.75T（约 80% 预训练 + 20% midtrain） | ≈35:1 | ≈815:1 |
+| [Marin Mochi 535B-A23B](https://marin.community/) | 535B | 23B | 18.75T（约 80% 预训练 + 20% midtrain） | ≈35:1 | ≈815:1 |
 
 MAI-Base-2 是基座模型，尚未公开权重；此前的 MAI-Thinking-1 是在 MAI-Base-1 上后训练得到的。Marin 的训练代号是"Hero Run"。遇到类似场景时，可以参考这两组配比，在可接受的成本内做过训练。
 
@@ -61,7 +61,7 @@ MAI-Base-2 是基座模型，尚未公开权重；此前的 MAI-Thinking-1 是�
 
 配方固定时，架构之间的比较可以靠 scaling ladder 外推，相对可控。
 
-做法是训练多个小规模的同架构模型，用各规模的最终 loss 拟合 scaling 曲线，预测大规模下的 loss。Marin 在 535B 的 Hero Run 开跑前搭了一个从 1.6B 到 27.7B 的四级 ladder，用来预测各训练阶段应达到的 loss；主训练曲线一旦偏离预测，就能更早排查数据、路由或优化器的问题（[来源](https://eu.36kr.com/zh/p/3954525263756422)）。
+做法是训练多个小规模的同架构模型，用各规模的最终 loss 拟合 scaling 曲线，预测大规模下的 loss。Marin 在 535B 的 Hero Run 开跑前搭了一个从 1.6B 到 27.7B 的四级 ladder，用来预测各训练阶段应达到的 loss；主训练曲线一旦偏离预测，就能更早排查数据、路由或优化器的问题（[来源](https://marin.community/)）。
 
 几个坑：
 
