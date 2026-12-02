@@ -1,7 +1,7 @@
 ### Hi, I'm Yicheng Wang 👋
 
 
-I write about pretraining and run small, reproducible experiments to check the ideas.
+I write about LLM training and run small, reproducible experiments to check the ideas.
 
 **Writing**
 
