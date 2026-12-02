@@ -25,7 +25,7 @@ For MoE, first say which parameters you divide by. Per total parameter, ratios s
 | Model | Total params | Active params | Training tokens | Tokens : total | Tokens : active |
 | --- | --- | --- | --- | --- | --- |
 | [MAI-Base-2](https://magica.com/news/microsoft-completes-pretraining-mai-base-2) | 2.8T | 80B | 50T (about 18% visual data, [source](https://www.winzheng.com/en/article/microsoft-mai-base-2-moe-pretraining-2026)) | ≈18:1 | ≈625:1 |
-| [Marin Mochi 535B-A23B](https://eu.36kr.com/zh/p/3954525263756422) | 535B | 23B | 18.75T (about 80% pretraining + 20% midtraining) | ≈35:1 | ≈815:1 |
+| [Marin Mochi 535B-A23B](https://marin.community/) | 535B | 23B | 18.75T (about 80% pretraining + 20% midtraining) | ≈35:1 | ≈815:1 |
 
 MAI-Base-2 is a base model whose weights are not public; the earlier MAI-Thinking-1 was post-trained from MAI-Base-1. Marin's run is nicknamed the "Hero Run". In a similar situation, these two ratios are a reasonable reference for how far to overtrain at an acceptable cost.
 
@@ -61,7 +61,7 @@ The knapsack view also partly explains catastrophic forgetting during SFT: new d
 
 With the recipe fixed, architectures can be compared by extrapolating a scaling ladder, which keeps the problem fairly tractable.
 
-The method is to train several small models of the same architecture, fit a scaling curve to their final losses, and predict the loss at large scale. Before starting its 535B Hero Run, Marin built a four-rung ladder from 1.6B to 27.7B to predict the loss each training stage should reach; when the main run drifts from the prediction, problems with data, routing or the optimizer surface earlier ([source](https://eu.36kr.com/zh/p/3954525263756422)).
+The method is to train several small models of the same architecture, fit a scaling curve to their final losses, and predict the loss at large scale. Before starting its 535B Hero Run, Marin built a four-rung ladder from 1.6B to 27.7B to predict the loss each training stage should reach; when the main run drifts from the prediction, problems with data, routing or the optimizer surface earlier ([source](https://marin.community/)).
 
 Some pitfalls:
 
