@@ -8,6 +8,7 @@ I write about LLM training and run small, reproducible experiments to check the 
 | Post | Languages |
 | --- | --- |
 | Some thoughts on pretraining: what pretraining prepares for post-training, CE loss vs. benchmarks, and how to judge data recipes and architectures | [English](posts/pretraining-thoughts.md) · [中文](posts/pretraining-thoughts.zh-CN.md) |
+| Some thoughts on MoE routing: sign vs. Quantile Balancing, a momentum bias update, and why per-step data mix matters more than balance itself | [English](posts/moe-routing-thoughts.md) · [中文](posts/moe-routing-thoughts.zh-CN.md) |
 
 **Experiments**
 
