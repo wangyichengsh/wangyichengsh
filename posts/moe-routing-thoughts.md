@@ -78,8 +78,6 @@ I had guessed that "unbalanced data in each step + balance enforced in each step
 
 A safer conclusion follows: **whether the model is MoE or dense, mid-training and post-training should also mix some general data, similar to the pretraining distribution, into every step**, rather than filling whole steps with math or code. Many models lose some of their expression and writing ability after math and code post-training, and overly uniform steps may be part of the reason. But dense models also forget during domain fine-tuning, so this cannot be attributed to MoE load balancing alone.
 
-To test whether MoE suffers additional harm, one could fine-tune only on math or code and compare how much general-domain loss degrades under three settings: an MoE that keeps balancing, an MoE with frozen biases, and a dense model. Only if degradation is clearly larger with balancing on would "balancing forces experts to train on tokens that are not theirs" hold.
-
 ## References
 
 - Wang et al. 2024, [Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts](https://arxiv.org/abs/2408.15664), arXiv:2408.15664
